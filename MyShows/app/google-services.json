@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880490269806",
+    "project_id": "myshowsdb",
+    "storage_bucket": "myshowsdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880490269806:android:a21939997431a9a5642a7f",
+        "android_client_info": {
+          "package_name": "com.example.myshows"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4CODxXUUstVaNJLeAG5e9JcKCg48xn8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

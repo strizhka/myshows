@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyShows</string>
+    <string name="search_hint">Поиск фильма…</string>
+    <string name="title_activity_menu">MenuActivity</string>
+</resources>
